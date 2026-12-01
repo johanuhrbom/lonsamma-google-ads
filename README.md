@@ -1,15 +1,39 @@
-Hej! Johan här, marknadsförare i Göteborg.
+# Lönsamma Google Ads
 
-Jag har jobbat mycket med betald media, framför allt Meta och Google, och har ofta varit den som vill veta om annonserna faktiskt går med vinst. Numera bygger jag också en del egna AI-skills och verktyg för att slippa göra samma saker om och om igen.
+Skills för Claude som hjälper en e-handel att styra Google Ads mot vinst i stället för mot ROAS från magkänsla.
 
-Det jag lägger upp här är sånt jag själv har haft nytta av. Det är på svenska och fritt att använda och ändra i.
+En skill är en instruktion som lär en AI-assistent ett arbetssätt. Då blir svaret lika bra varje gång, i stället för att var och en skriver sina egna prompter.
 
-Just nu finns:
+## Innehåll
 
-- [lonsamma-google-ads](https://github.com/johanuhrbom/lonsamma-google-ads): räknar fram budmål i Google Ads utifrån vad en order faktiskt tjänar
+| Skill | När du använder den | Vad du får |
+|---|---|---|
+| budmal-fran-lonsamhet | När mål-ROAS eller COS ska sättas eller ses över | Breakeven per order, rekommenderat budmål per kampanjtyp och hur stora steg du bör ändra i |
 
-Fler kommer, bland annat kring tillväxt och nya affärer på en kreativ byrå.
+## Kom igång
 
-Mer om mig finns på [johanuhrbom.com](https://www.johanuhrbom.com). Hör gärna av dig om du testar något och har synpunkter.
+1. Ladda ner mappen för den skill du vill använda (under `skills/`).
+2. Lägg till den som skill i Claude (Inställningar → Skills), eller lägg mappen i `.claude/skills/` om du använder Claude Code.
+3. Skriv som vanligt, till exempel "vilket ROAS-mål ska vi ha i PMax?". Claude väljer rätt skill själv.
 
-Allt här är personliga projekt och har ingen koppling till någon arbetsgivare.
+## Tankarna bakom
+
+- **Lönsamhet före ROAS.** Ett ROAS-mål säger inget förrän du vet vad en order tjänar efter inköp, frakt och returer.
+- **Inga påhittade siffror.** Skillen ber om dina egna siffror och märker tydligt ut det som är antaganden.
+- **Små steg.** Budmålen ändras högst ±20 % åt gången, så att Googles budgivning hinner anpassa sig.
+- **Testa det du antar.** Hur mycket försäljning annonserna faktiskt skapar är det största antagandet. Det bör prövas med geo- eller holdout-test.
+- **Allmän.** Här finns inga företagsspecifika uppgifter. Lägg in dina egna marginaler och kostnader för bäst resultat.
+
+## Bra att veta
+
+Det här är ett personligt projekt utan koppling till någon arbetsgivare. Siffrorna i exemplen är påhittade.
+
+Gjord av [Johan Uhrbom](https://www.johanuhrbom.com).
+
+## In English
+
+A Claude skill in Swedish for e-commerce teams: set Google Ads target ROAS/COS from order profitability (margin, shipping, returns and incrementality) instead of gut feeling or history.
+
+## Licens
+
+MIT, se [LICENSE](LICENSE).
